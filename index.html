@@ -32,7 +32,7 @@
     }
 
     .container {
-      max-width: 640px;
+      max-width: 680px;
       width: 100%;
       background: rgba(30, 41, 59, 0.75);
       backdrop-filter: blur(12px);
@@ -55,7 +55,7 @@
     }
 
     h1 {
-      font-size: 2.2rem;
+      font-size: 2.1rem;
       line-height: 1.2;
       margin-bottom: 12px;
     }
@@ -64,7 +64,23 @@
       color: var(--muted);
       font-size: 1.05rem;
       line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .family-strip {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
       margin-bottom: 28px;
+    }
+
+    .pill {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--text);
+      font-size: 0.9rem;
+      padding: 8px 14px;
+      border-radius: 999px;
     }
 
     .grid {
@@ -143,9 +159,15 @@
     <span class="badge">AWS Amplify ile Yayında</span>
     <h1>Merhaba, Ben Alperen</h1>
     <p>
-      Web geliştirme, bulut teknolojileri ve modern yazılım mimarileri üzerine çalışıyorum. 
+      Web geliştirme, bulut teknolojileri ve modern yazılım mimarileri üzerine çalışıyorum.
       Bu sayfa GitHub üzerinden otomatik olarak AWS Amplify ile dağıtılmaktadır.
     </p>
+
+    <div class="family-strip">
+      <span class="pill">Alperen</span>
+      <span class="pill">Dede</span>
+      <span class="pill">Ömer</span>
+    </div>
 
     <div class="grid">
       <div class="card">
@@ -153,12 +175,12 @@
         <span>HTML5, CSS3, Modern UI</span>
       </div>
       <div class="card">
-        <h3>Cloud & DevOps</h3>
+        <h3>Cloud &amp; DevOps</h3>
         <span>AWS Amplify, CI/CD</span>
       </div>
       <div class="card">
         <h3>Versiyon Kontrol</h3>
-        <span>Git & GitHub</span>
+        <span>Git &amp; GitHub</span>
       </div>
     </div>
 
