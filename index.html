@@ -3,17 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alperen Demirci | Portfolyo</title>
+  <title>BEŞİKTAŞ</title>
   <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-hover: #0284c7;
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
@@ -21,9 +12,9 @@
     }
 
     body {
+      background: #000000;
+      color: #ffffff;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top right, #1e293b, var(--bg));
-      color: var(--text);
       min-height: 100vh;
       display: flex;
       align-items: center;
@@ -31,167 +22,70 @@
       padding: 24px;
     }
 
-    .container {
-      max-width: 680px;
+    .box {
       width: 100%;
-      background: rgba(30, 41, 59, 0.75);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(148, 163, 184, 0.15);
-      border-radius: 20px;
-      padding: 40px;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      max-width: 480px;
+      border: 2px solid #ffffff;
+      padding: 36px 28px;
+      text-align: center;
+      background: #000000;
     }
 
-    .badge {
-      display: inline-block;
-      background: rgba(56, 189, 248, 0.15);
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 999px;
-      margin-bottom: 20px;
-      letter-spacing: 0.5px;
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #ffffff;
+    }
+
+    .crest {
+      width: 44px;
+      height: 52px;
+      flex-shrink: 0;
     }
 
     h1 {
-      font-size: 2.1rem;
-      line-height: 1.2;
-      margin-bottom: 12px;
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: 3px;
+      line-height: 1;
     }
 
-    p {
-      color: var(--muted);
-      font-size: 1.05rem;
-      line-height: 1.6;
-      margin-bottom: 24px;
-    }
-
-    .family-strip {
+    .names {
       display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 28px;
-    }
-
-    .pill {
-      background: rgba(15, 23, 42, 0.7);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      color: var(--text);
-      font-size: 0.9rem;
-      padding: 8px 14px;
-      border-radius: 999px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 16px;
-      margin-bottom: 32px;
-    }
-
-    .card {
-      background: rgba(15, 23, 42, 0.6);
-      border: 1px solid rgba(148, 163, 184, 0.1);
-      border-radius: 12px;
-      padding: 16px;
-    }
-
-    .card h3 {
-      font-size: 0.95rem;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-
-    .card span {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .actions {
-      display: flex;
+      justify-content: center;
       gap: 12px;
       flex-wrap: wrap;
     }
 
-    a.btn {
-      text-decoration: none;
-      padding: 12px 22px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: all 0.2s ease;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #0f172a;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      color: #fff;
-    }
-
-    .btn-secondary {
-      border: 1px solid rgba(148, 163, 184, 0.3);
-      color: var(--text);
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    footer {
-      margin-top: 32px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(148, 163, 184, 0.1);
-      font-size: 0.8rem;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
+    .name {
+      border: 1px solid #ffffff;
+      padding: 10px 18px;
+      font-size: 1.1rem;
+      font-weight: 700;
     }
   </style>
 </head>
 <body>
-  <main class="container">
-    <span class="badge">AWS Amplify ile Yayında</span>
-    <h1>Merhaba, Ben Alperen</h1>
-    <p>
-    alptekin zengin değişik
-    </p>
-
-    <div class="family-strip">
-      <span class="pill">Alperen</span>
-      <span class="pill">Dede</span>
-      <span class="pill">Ömer</span>
+  <main class="box">
+    <div class="header">
+      <svg class="crest" viewBox="0 0 80 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Beşiktaş amblemi">
+        <path d="M40 4L74 18V50C74 72 58 86 40 92C22 86 6 72 6 50V18L40 4Z" fill="#000000" stroke="#ffffff" stroke-width="5"/>
+        <path d="M22 30H58L52 40H44V68H36V40H28L22 30Z" fill="#ffffff"/>
+        <path d="M18 46L34 54L24 62L18 46Z" fill="#ffffff"/>
+        <path d="M62 46L46 54L56 62L62 46Z" fill="#ffffff"/>
+      </svg>
+      <h1>BEŞİKTAŞ</h1>
     </div>
 
-    <div class="grid">
-      <div class="card">
-        <h3>Frontend</h3>
-        <span>HTML5, CSS3, Modern UI</span>
-      </div>
-      <div class="card">
-        <h3>Cloud &amp; DevOps</h3>
-        <span>AWS Amplify, CI/CD</span>
-      </div>
-      <div class="card">
-        <h3>Versiyon Kontrol</h3>
-        <span>Git &amp; GitHub</span>
-      </div>
+    <div class="names">
+      <div class="name">Alperen</div>
+      <div class="name">Dede</div>
+      <div class="name">Ömer</div>
     </div>
-
-    <div class="actions">
-      <a href="https://github.com/alperen2006demirci-spec" target="_blank" class="btn btn-primary">GitHub Profilim</a>
-      <a href="mailto:iletisim@ornek.com" class="btn btn-secondary">İletişime Geç</a>
-    </div>
-
-    <footer>
-      <span>© 2026 Alperen Demirci</span>
-      <span>main branch • Auto-Deploy</span>
-    </footer>
   </main>
 </body>
 </html>
